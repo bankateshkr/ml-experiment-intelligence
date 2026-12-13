@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "run_id": "petseg-mobilenet-128",
+  "task": "semantic_segmentation",
+  "dataset": "Oxford-IIIT Pet (Binary Foreground)",
+  "model_arch": "mobilenetv2_unet",
+  "seed": 42,
+  "config": {
+    "input_size": 128,
+    "lr": 0.001,
+    "epochs": 6,
+    "batch_size": 32,
+    "optimizer": "AdamW",
+    "train_samples": 1200,
+    "val_samples": 300
+  },
+  "metrics": {
+    "dice": 0.921,
+    "mean_iou": 0.8536,
+    "val_loss": 0.1705,
+    "latency_ms": 6.592,
+    "peak_memory_mb": 108.48,
+    "params_m": 4.121
+  },
+  "environment": {
+    "device": "Tesla T4",
+    "torch_version": "2.14.1+cu130",
+    "timestamp_utc": "2026-12-13T10:43:51.817089+00:00"
+  }
+}

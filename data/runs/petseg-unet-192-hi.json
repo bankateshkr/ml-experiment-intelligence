@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "run_id": "petseg-unet-192-hi",
+  "task": "semantic_segmentation",
+  "dataset": "Oxford-IIIT Pet (Binary Foreground)",
+  "model_arch": "compact_unet",
+  "seed": 42,
+  "config": {
+    "input_size": 192,
+    "lr": 0.001,
+    "epochs": 6,
+    "batch_size": 32,
+    "optimizer": "AdamW",
+    "train_samples": 1200,
+    "val_samples": 300
+  },
+  "metrics": {
+    "dice": 0.7985,
+    "mean_iou": 0.6646,
+    "val_loss": 0.3848,
+    "latency_ms": 3.17,
+    "peak_memory_mb": 76.36,
+    "params_m": 1.948
+  },
+  "environment": {
+    "device": "Tesla T4",
+    "torch_version": "2.14.1+cu130",
+    "timestamp_utc": "2026-12-13T10:42:06.822880+00:00"
+  }
+}
